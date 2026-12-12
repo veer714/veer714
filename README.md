@@ -153,9 +153,9 @@ My running log of LeetCode solutions in Java. This is the fundamentals workout b
 <!--ACTIVITY:START-->
 - ☄️ pushed to [`portfolio`](https://github.com/veer714/portfolio) · 17d ago
 - ☄️ pushed to [`veer714`](https://github.com/veer714/veer714) · 17d ago
-- ☄️ pushed to [`portfolio`](https://github.com/veer714/portfolio) · 16d ago
-- ☄️ pushed to [`register`](https://github.com/veer714/register) · 20d ago
-- ☄️ pushed to [`register`](https://github.com/veer714/register) · 20d ago
+- ☄️ pushed to [`portfolio`](https://github.com/veer714/portfolio) · 17d ago
+- ☄️ pushed to [`register`](https://github.com/veer714/register) · 21d ago
+- ☄️ pushed to [`register`](https://github.com/veer714/register) · 21d ago
 <!--ACTIVITY:END-->
 
 ---
