@@ -151,11 +151,11 @@ My running log of LeetCode solutions in Java. This is the fundamentals workout b
 ### ☄️ Latest pushes
 
 <!--ACTIVITY:START-->
-- ☄️ pushed to [`portfolio`](https://github.com/veer714/portfolio) · 18d ago
-- ☄️ pushed to [`veer714`](https://github.com/veer714/veer714) · 18d ago
-- ☄️ pushed to [`portfolio`](https://github.com/veer714/portfolio) · 18d ago
-- ☄️ pushed to [`register`](https://github.com/veer714/register) · 22d ago
-- ☄️ pushed to [`register`](https://github.com/veer714/register) · 22d ago
+- ☄️ pushed to [`portfolio`](https://github.com/veer714/portfolio) · 19d ago
+- ☄️ pushed to [`veer714`](https://github.com/veer714/veer714) · 19d ago
+- ☄️ pushed to [`portfolio`](https://github.com/veer714/portfolio) · 19d ago
+- ☄️ pushed to [`register`](https://github.com/veer714/register) · 23d ago
+- ☄️ pushed to [`register`](https://github.com/veer714/register) · 23d ago
 <!--ACTIVITY:END-->
 
 ---
